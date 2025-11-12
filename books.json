@@ -1,0 +1,21 @@
+[
+    {
+      "isbn": "9780143127550",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "reviews": {}
+    },
+    {
+      "isbn": "9780307592832",
+      "title": "The Girl with the Dragon Tattoo",
+      "author": "Stieg Larsson",
+      "reviews": {}
+    },
+    {
+      "isbn": "9780553293357",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "reviews": {}
+    }
+  ]
+  
